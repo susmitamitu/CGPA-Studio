@@ -299,3 +299,95 @@ button {
         padding: 12px;
     }
 }
+/* ===== COLOURFUL CGPA STUDIO ===== */
+
+html, body {
+    background: linear-gradient(
+        135deg,
+        #ddd6fe,
+        #fbcfe8,
+        #bfdbfe,
+        #a5f3fc
+    ) !important;
+    background-attachment: fixed !important;
+}
+
+/* Colourful cards */
+.card,
+.semester-card,
+.stat-card {
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,0.95),
+        rgba(245,208,254,0.75)
+    ) !important;
+    border: 1px solid white !important;
+    border-radius: 22px !important;
+    box-shadow: 0 8px 25px rgba(126,34,206,0.15);
+}
+
+/* Headings */
+h1 {
+    color: #7e22ce !important;
+}
+
+h2, h3 {
+    color: #9333ea !important;
+}
+
+/* Buttons */
+button {
+    background: linear-gradient(
+        135deg,
+        #9333ea,
+        #ec4899,
+        #06b6d4
+    ) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 14px !important;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.1);
+}
+
+/* Input fields */
+input, select, textarea {
+    border: 2px solid #c084fc !important;
+    border-radius: 12px !important;
+}
+
+/* Table */
+th {
+    background: #9333ea !important;
+    color: white !important;
+}
+
+/* Smooth animation */
+.card, .semester-card, button {
+    transition: all 0.3s ease;
+}
+
+/* Mobile */
+* {
+    box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    img, canvas {
+        max-width: 100%;
+    }
+
+    table {
+        display: block;
+        max-width: 100%;
+        overflow-x: auto;
+    }
+}
