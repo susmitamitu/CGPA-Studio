@@ -391,3 +391,39 @@ th {
         overflow-x: auto;
     }
 }
+/* Colourful Semester Cards */
+
+.semester-card:nth-child(6n+1) {
+  background: linear-gradient(135deg,#ffd6e7,#ffb3c6) !important;
+}
+
+.semester-card:nth-child(6n+2) {
+  background: linear-gradient(135deg,#d8c7ff,#b9a0ff) !important;
+}
+
+.semester-card:nth-child(6n+3) {
+  background: linear-gradient(135deg,#c2f0ff,#91dfff) !important;
+}
+
+.semester-card:nth-child(6n+4) {
+  background: linear-gradient(135deg,#c9f7d5,#91e6b0) !important;
+}
+
+.semester-card:nth-child(6n+5) {
+  background: linear-gradient(135deg,#fff0b8,#ffda7a) !important;
+}
+
+.semester-card:nth-child(6n+6) {
+  background: linear-gradient(135deg,#ffd8c2,#ffad91) !important;
+}
+
+.semester-card {
+  border: 2px solid rgba(255,255,255,.9) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 8px 22px rgba(120,70,150,.15) !important;
+  transition: .3s ease !important;
+}
+
+.semester-card:hover {
+  transform: translateY(-5px);
+}
