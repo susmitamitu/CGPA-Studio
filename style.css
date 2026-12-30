@@ -427,3 +427,155 @@ th {
 .semester-card:hover {
   transform: translateY(-5px);
 }
+/* ===== CGPA STUDIO PREMIUM DARK THEME ===== */
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  min-height: 100%;
+  background: #090b1a !important;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 10% 10%, #35205c 0%, transparent 38%),
+    radial-gradient(ellipse at 90% 80%, #102d50 0%, transparent 40%),
+    linear-gradient(135deg, #090b1a, #11152b, #17102b) !important;
+  background-attachment: fixed !important;
+  color: #f5f3ff !important;
+}
+
+/* Headings and text */
+h1, h2, h3, h4 {
+  color: #e9d5ff !important;
+}
+
+p, label, span {
+  color: inherit;
+}
+
+/* Cards and panels */
+[class*="card"],
+[class*="panel"],
+[class*="box"],
+[class*="container"] {
+  background: linear-gradient(
+    145deg,
+    rgba(40, 35, 75, 0.92),
+    rgba(20, 30, 55, 0.94)
+  ) !important;
+  color: #f5f3ff !important;
+  border: 1px solid rgba(192, 132, 252, 0.28) !important;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+/* Inputs and dropdowns */
+input, select, textarea {
+  background: #171a32 !important;
+  color: #ffffff !important;
+  border: 1px solid #9b72d0 !important;
+  border-radius: 12px !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #aaa3c3 !important;
+}
+
+/* Buttons */
+button {
+  background: linear-gradient(120deg, #8b5cf6, #d946ef, #ec4899) !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 12px !important;
+  transition: all .3s ease !important;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 8px 24px rgba(217,70,239,.35);
+}
+
+/* Tables */
+table {
+  color: #f5f3ff !important;
+  border-color: #51416f !important;
+}
+
+th {
+  background: #59358c !important;
+  color: white !important;
+}
+
+td {
+  background: rgba(35, 30, 65, .8) !important;
+  color: #f5f3ff !important;
+}
+
+/* Links */
+a {
+  color: #c4b5fd !important;
+}
+
+/* ===== ANIMATIONS ===== */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes glow {
+  0%, 100% {
+    box-shadow: 0 0 8px rgba(168,85,247,.12);
+  }
+  50% {
+    box-shadow: 0 0 22px rgba(168,85,247,.3);
+  }
+}
+
+[class*="card"],
+[class*="panel"] {
+  animation: fadeUp .7s ease both, glow 4s ease-in-out infinite;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+[class*="card"]:hover,
+[class*="panel"]:hover {
+  transform: translateY(-5px);
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+    max-width: 100%;
+  }
+
+  button {
+    max-width: 100%;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
