@@ -90,3 +90,7 @@ img, canvas {
 body {
     background: #f0abfc !important;
 }
+html, body {
+    background: #f0abfc !important;
+    background-image: none !important;
+}
