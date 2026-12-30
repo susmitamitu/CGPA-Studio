@@ -87,3 +87,6 @@ img, canvas {
         overflow-x: auto;
     }
 }
+body {
+    background: #f0abfc !important;
+}
